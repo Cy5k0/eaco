@@ -1,0 +1,105 @@
+{
+  "coordinacion": {
+    "id": "pamela-rosas",
+    "nombre": "Pamela Rosas",
+    "cargo": "Coordinadora PIE",
+    "email": "pamela.rosas@daemosorno.cl",
+    "foto": "assets/img/personal/Pamela-Rosas.webp",
+    "titulo": "[Por confirmar con RR. HH./PIE]",
+    "resena": "[Por confirmar con RR. HH./PIE]",
+    "linkedinUrl": null
+  },
+  "equipo": [
+    {
+      "id": "natali-cardenas",
+      "grupo": "multidisciplinario",
+      "iniciales": "NC",
+      "especialidadClase": "to",
+      "nombre": "Natali Cárdenas",
+      "cargo": "Terapeuta Ocupacional",
+      "cursos": null,
+      "email": "natali.cardenas@daemosorno.cl",
+      "titulo": "[Por confirmar con RR. HH./PIE]",
+      "resena": "[Por confirmar con RR. HH./PIE]",
+      "linkedinUrl": null
+    },
+    {
+      "id": "constanza-moll",
+      "grupo": "multidisciplinario",
+      "iniciales": "CM",
+      "especialidadClase": "psicologia",
+      "nombre": "Constanza Moll",
+      "cargo": "Psicóloga",
+      "cursos": null,
+      "email": "constanza.moll@daemosorno.cl",
+      "titulo": "[Por confirmar con RR. HH./PIE]",
+      "resena": "[Por confirmar con RR. HH./PIE]",
+      "linkedinUrl": null
+    },
+    {
+      "id": "elena-pizarro",
+      "grupo": "multidisciplinario",
+      "iniciales": "EP",
+      "especialidadClase": "fono",
+      "nombre": "Elena Pizarro",
+      "cargo": "Fonoaudióloga",
+      "cursos": null,
+      "email": "elena.pizarro@daemosorno.cl",
+      "titulo": "[Por confirmar con RR. HH./PIE]",
+      "resena": "[Por confirmar con RR. HH./PIE]",
+      "linkedinUrl": null
+    },
+    {
+      "id": "daniela-munoz",
+      "grupo": "educadoras",
+      "iniciales": "DM",
+      "especialidadClase": "ed-dif",
+      "nombre": "Daniela Muñoz",
+      "cargo": "Educadora Diferencial",
+      "cursos": "Prekinder, Kinder y 1º Básico",
+      "email": "daniela.munoz@daemosorno.cl",
+      "titulo": "[Por confirmar con RR. HH./PIE]",
+      "resena": "[Por confirmar con RR. HH./PIE]",
+      "linkedinUrl": null
+    },
+    {
+      "id": "zaida-sepulveda",
+      "grupo": "educadoras",
+      "iniciales": "ZS",
+      "especialidadClase": "ed-dif",
+      "nombre": "Zaida Sepúlveda",
+      "cargo": "Educadora Diferencial",
+      "cursos": "2º, 3º y 4º Básico",
+      "email": "zaida.sepulveda@daemosorno.cl",
+      "titulo": "[Por confirmar con RR. HH./PIE]",
+      "resena": "[Por confirmar con RR. HH./PIE]",
+      "linkedinUrl": null
+    },
+    {
+      "id": "viroscka-rios",
+      "grupo": "educadoras",
+      "iniciales": "VR",
+      "especialidadClase": "ed-dif",
+      "nombre": "Viroscka Rios",
+      "cargo": "Educadora Diferencial",
+      "cursos": "6º, 7º A y 7º B",
+      "email": "viroscka.rios@daemosorno.cl",
+      "titulo": "[Por confirmar con RR. HH./PIE]",
+      "resena": "[Por confirmar con RR. HH./PIE]",
+      "linkedinUrl": null
+    },
+    {
+      "id": "noemi-quintana",
+      "grupo": "educadoras",
+      "iniciales": "NQ",
+      "especialidadClase": "ed-dif",
+      "nombre": "Noemí Quintana",
+      "cargo": "Educadora Diferencial",
+      "cursos": "5º, 8º A y 8º B",
+      "email": "noemi.quintana@daemosorno.cl",
+      "titulo": "[Por confirmar con RR. HH./PIE]",
+      "resena": "[Por confirmar con RR. HH./PIE]",
+      "linkedinUrl": null
+    }
+  ]
+}

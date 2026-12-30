@@ -2,30 +2,34 @@
 <html lang="es">
 
 <head>
-  <!-- Google Analytics / Google Tag Manager -->
-  <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-TF784BDX"></script>
+  <!-- Google Tag Manager -->
   <script>
     window.dataLayer = window.dataLayer || [];
-    function gtag(){dataLayer.push(arguments);}
-    gtag('js', new Date());
+    window.dataLayer.push({
+      'gtm.start': new Date().getTime(),
+      event: 'gtm.js'
+    });
   </script>
+  <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-TF784BDX"></script>
 
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Programa PIE - Escuela de Artes y Cultura</title>
-  <meta name="description" content="Conoce al equipo del Programa de Integración Escolar (PIE) de nuestra escuela.">
+  <meta name="description"
+    content="Conoce al equipo del Programa de Integración Escolar (PIE) de la Escuela de Artes y Cultura de Osorno, sus especialidades, cursos asignados y canales de contacto.">
   <meta name="keywords"
-    content="PIE, Programa de Integración Escolar, equipo, profesionales, escuela, artes, cultura, Osorno">
+    content="PIE, Programa de Integración Escolar, equipo, profesionales, educadoras diferenciales, escuela, artes, cultura, Osorno">
   <meta name="author" content="Francisco Colomer Bonometti">
 
   <meta property="og:title" content="Programa PIE - Escuela de Artes y Cultura">
   <meta property="og:description"
-    content="Conoce al equipo del Programa de Integración Escolar (PIE) de nuestra escuela.">
+    content="Conoce al equipo del Programa de Integración Escolar (PIE) de nuestra escuela y sus canales de contacto.">
   <meta property="og:image" content="https://www.escueladeartesycultura.com/assets/img/carousel_01.webp">
   <meta property="og:url" content="https://www.escueladeartesycultura.com/programa-pie.html">
+  <link rel="canonical" href="https://www.escueladeartesycultura.com/programa-pie.html">
   <meta name="twitter:card" content="summary_large_image">
 
-  <!-- SEO: Schema SpecialEducation WebPage para programa PIE (Regla 4 GEMINI.md) -->
+  <!-- SEO: Schema WebPage + ItemList del equipo PIE para buscadores e IA (Regla 4 GEMINI.md) -->
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -38,7 +42,102 @@
       "name": "Escuela de Artes y Cultura",
       "url": "https://www.escueladeartesycultura.com"
     },
-    "specialty": "Educación Inclusiva y Diferencial"
+    "mainEntity": {
+      "@type": "ItemList",
+      "name": "Equipo Programa de Integración Escolar (PIE)",
+      "numberOfItems": 8,
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "item": {
+            "@type": "Person",
+            "name": "Pamela Rosas",
+            "jobTitle": "Coordinadora PIE",
+            "email": "pamela.rosas@daemosorno.cl",
+            "image": "https://www.escueladeartesycultura.com/assets/img/personal/Pamela-Rosas.webp",
+            "worksFor": { "@type": "School", "name": "Escuela de Artes y Cultura" }
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "item": {
+            "@type": "Person",
+            "name": "Natali Cárdenas",
+            "jobTitle": "Terapeuta Ocupacional",
+            "email": "natali.cardenas@daemosorno.cl",
+            "worksFor": { "@type": "School", "name": "Escuela de Artes y Cultura" }
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "item": {
+            "@type": "Person",
+            "name": "Constanza Moll",
+            "jobTitle": "Psicóloga",
+            "email": "constanza.moll@daemosorno.cl",
+            "worksFor": { "@type": "School", "name": "Escuela de Artes y Cultura" }
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 4,
+          "item": {
+            "@type": "Person",
+            "name": "Elena Pizarro",
+            "jobTitle": "Fonoaudióloga",
+            "email": "elena.pizarro@daemosorno.cl",
+            "worksFor": { "@type": "School", "name": "Escuela de Artes y Cultura" }
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 5,
+          "item": {
+            "@type": "Person",
+            "name": "Daniela Muñoz",
+            "jobTitle": "Educadora Diferencial Prekinder, Kinder y 1º Básico",
+            "email": "daniela.munoz@daemosorno.cl",
+            "worksFor": { "@type": "School", "name": "Escuela de Artes y Cultura" }
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 6,
+          "item": {
+            "@type": "Person",
+            "name": "Zaida Sepúlveda",
+            "jobTitle": "Educadora Diferencial 2º, 3º y 4º Básico",
+            "email": "zaida.sepulveda@daemosorno.cl",
+            "worksFor": { "@type": "School", "name": "Escuela de Artes y Cultura" }
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 7,
+          "item": {
+            "@type": "Person",
+            "name": "Viroscka Rios",
+            "jobTitle": "Educadora Diferencial 6º, 7º A y 7º B",
+            "email": "viroscka.rios@daemosorno.cl",
+            "worksFor": { "@type": "School", "name": "Escuela de Artes y Cultura" }
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 8,
+          "item": {
+            "@type": "Person",
+            "name": "Noemí Quintana",
+            "jobTitle": "Educadora Diferencial 5º, 8º A y 8º B",
+            "email": "noemi.quintana@daemosorno.cl",
+            "worksFor": { "@type": "School", "name": "Escuela de Artes y Cultura" }
+          }
+        }
+      ]
+    }
   }
   </script>
 
@@ -61,7 +160,7 @@
   <meta name="msapplication-TileImage" content="assets/img/favicons/ms-icon-144x144.png">
   <meta name="theme-color" content="#ffffff">
 
-  <!-- Bootstrap CSS -->
+  <!-- Bootstrap CSS (versión fijada; verificar actualizaciones periódicamente) -->
   <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
   <!-- Bootstrap Icons -->
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
@@ -75,172 +174,554 @@
   <!-- Custom CSS -->
   <link rel="stylesheet" href="assets/css/custom-bootstrap.css">
   <link rel="stylesheet" href="assets/css/styles.css">
-  <!-- <link rel="stylesheet" href="assets/css/pie.css"> -->
+  <link rel="stylesheet" href="assets/css/programa-pie.css">
 </head>
 
 <body>
+  <!-- Google Tag Manager (noscript) -->
+  <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-TF784BDX" height="0" width="0"
+      class="pie-gtm-frame" title="Google Tag Manager"></iframe></noscript>
+  <a href="#contenido-principal" class="pie-skip-link">Saltar al contenido principal</a>
 
-  <main class="container py-5">
-    <h1 class="text-center mb-5">Programa de Integración Escolar (PIE)</h1>
+  <main class="pie-page">
+    <!-- Encabezado principal -->
+    <header class="pie-hero">
+      <div class="container pie-hero__inner">
+        <span class="pie-hero__badge">
+          <i class="bi bi-universal-access-circle" aria-hidden="true"></i>
+          Inclusión y Diversidad
+        </span>
+        <h1 id="contenido-principal" tabindex="-1" class="pie-hero__title">Programa de Integración Escolar (PIE)</h1>
+        <!-- BLUF: respuesta directa sobre la composición y propósito del equipo PIE -->
+        <p class="pie-hero__lead">
+          El Programa de Integración Escolar de la Escuela de Artes y Cultura acompaña a estudiantes con Necesidades Educativas Especiales mediante un equipo de 8 profesionales: una coordinadora, tres especialistas del área multidisciplinaria y cuatro educadoras diferenciales asignadas por curso.
+        </p>
 
-    <!-- Presentación Jefa PIE -->
-    <section class="mb-5 py-4 bg-light rounded-3 border directivo-card">
-      <div class="container-fluid">
-        <div class="row align-items-center">
-          <div class="col-md-4 text-center mb-4 mb-md-0">
-            <img src="assets/img/personal/Pamela-Rosas.webp" class="img-fluid rounded-3 shadow-sm"
-              alt="Pamela Rosas Coordinadora PIE">
-          </div>
-          <div class="col-md-8">
-            <h2 class="display-6">Un Mensaje de Nuestra Coordinadora</h2>
-            <p class="lead">
-              Les doy la más cordial bienvenida al espacio de nuestro Programa de Integración Escolar. En la Escuela de
-              Artes y Cultura, creemos en una educación que valora la diversidad y potencia las habilidades únicas de
-              cada estudiante.
+        <nav class="pie-jump-nav" aria-label="Secciones del equipo PIE">
+          <a href="#coordinacion" class="pie-jump-nav__link">
+            <span>Coordinación</span>
+            <span class="pie-jump-nav__count">1</span>
+          </a>
+          <a href="#multidisciplinario" class="pie-jump-nav__link">
+            <span>Área Multidisciplinaria</span>
+            <span class="pie-jump-nav__count">3</span>
+          </a>
+          <a href="#educadoras-diferenciales" class="pie-jump-nav__link">
+            <span>Educadoras Diferenciales</span>
+            <span class="pie-jump-nav__count">4</span>
+          </a>
+        </nav>
+      </div>
+    </header>
+
+    <div class="container">
+      <!-- Presentación Coordinadora PIE (única fotografía de la página) -->
+      <section id="coordinacion" class="pie-section" aria-labelledby="titulo-coordinacion">
+        <article class="pie-coordinator">
+          <img src="assets/img/personal/Pamela-Rosas.webp" class="pie-coordinator__photo"
+            alt="Pamela Rosas, Coordinadora PIE">
+
+          <div class="pie-coordinator__content">
+            <span class="pie-coordinator__eyebrow">Coordinación PIE</span>
+            <h2 id="titulo-coordinacion" class="pie-coordinator__title">Un Mensaje de Nuestra Coordinadora</h2>
+            <p class="pie-coordinator__lead">
+              Les doy la más cordial bienvenida al espacio de nuestro Programa de Integración Escolar. En la Escuela de Artes y Cultura creemos en una educación que valora la diversidad y potencia las habilidades únicas de cada estudiante.
             </p>
-            <p>
-              Nuestro equipo de profesionales está comprometido con la creación de un ambiente de aprendizaje inclusivo,
-              donde todos los niños, niñas y jóvenes reciban el apoyo necesario para desarrollarse integralmente. Los
-              invitamos a conocer más sobre nuestro trabajo y a colaborar con nosotros en esta importante misión.
+            <p class="pie-coordinator__text">
+              Nuestro equipo de profesionales está comprometido con la creación de un ambiente de aprendizaje inclusivo, donde todos los niños, niñas y jóvenes reciban el apoyo necesario para desarrollarse integralmente. Los invitamos a conocer más sobre nuestro trabajo y a colaborar con nosotros en esta importante misión.
             </p>
-            <div class="directivo-info text-center mt-4">
-              <h5>Pamela Rosas</h5>
-              <p class="text-muted">Coordinadora PIE</p>
-              <p class="teacher-contact" onclick="copiarEmail('pamela.rosas@daemosorno.cl')">
-                <i class="bi bi-envelope-fill"></i>pamela.rosas@daemosorno.cl
-              </p>
-              <a href="mailto:pamela.rosas@daemosorno.cl" class="btn">Contactar</a>
+
+            <div class="pie-coordinator__identity">
+              <h3 class="pie-coordinator__name">Pamela Rosas</h3>
+              <p class="pie-coordinator__role">Coordinadora PIE</p>
+
+              <dl class="pie-credentials">
+                <div class="pie-credentials__item">
+                  <dt class="pie-credentials__label">
+                    <i class="bi bi-award-fill" aria-hidden="true"></i>
+                    <span>Título / Formación</span>
+                  </dt>
+                  <dd id="coord-titulo" class="pie-credentials__value pie-credentials__value--pending">[Por confirmar con RR. HH./PIE]</dd>
+                </div>
+                <div class="pie-credentials__item">
+                  <dt class="pie-credentials__label">
+                    <i class="bi bi-file-earmark-text-fill" aria-hidden="true"></i>
+                    <span>Reseña académica</span>
+                  </dt>
+                  <dd id="coord-resena" class="pie-credentials__value pie-credentials__value--pending">[Por confirmar con RR. HH./PIE]</dd>
+                </div>
+              </dl>
+
+              <div class="pie-coordinator__contact">
+                <div class="pie-email-box">
+                  <span class="pie-email-box__address" id="email-pamela-rosas">pamela.rosas@daemosorno.cl</span>
+                  <span class="pie-copy">
+                    <button type="button" class="pie-copy-btn" command="--copy" commandfor="email-pamela-rosas"
+                      aria-label="Copiar correo de Pamela Rosas">
+                      <i class="bi bi-copy pie-icon-copy" aria-hidden="true"></i>
+                      <i class="bi bi-check-lg pie-icon-check" aria-hidden="true"></i>
+                    </button>
+                    <span class="pie-copy-tip" role="status"></span>
+                  </span>
+                </div>
+
+                <div class="pie-actions">
+                  <a href="mailto:pamela.rosas@daemosorno.cl" class="pie-btn pie-btn--primary"
+                    aria-label="Contactar a Pamela Rosas por correo">
+                    <i class="bi bi-envelope-fill" aria-hidden="true"></i>
+                    <span>Contactar</span>
+                  </a>
+                  <span id="coord-linkedin-slot" class="pie-contents">
+                    <button type="button" class="pie-btn pie-btn--linkedin pie-btn--disabled" aria-disabled="true"
+                      aria-label="LinkedIn de Pamela Rosas no disponible">
+                      <i class="bi bi-linkedin" aria-hidden="true"></i>
+                      <span>LinkedIn</span>
+                    </button>
+                  </span>
+                </div>
+              </div>
             </div>
           </div>
-        </div>
-      </div>
-    </section>
-    <!-- Fin Presentación Jefa PIE -->
+        </article>
+      </section>
 
-    <h2 class="text-center mb-4">Nuestro Equipo</h2>
-    <div class="row" id="pie-team">
-      <!-- Placeholder for a team member -->
-      <div class="col-lg-3 col-md-4 col-sm-6 mb-4">
-        <div class="card team-card h-100 text-center">
-          <div class="img-overlay"></div>
-          <img src="assets/img/personal/Natali-Cardenas.webp" class="card-img-top team-card-img"
-            alt="Natali Cardenas Psicóloga PIE">
-          <div class="card-body">
-            <h5 class="card-title">Natali Cardenas</h5>
-            <p class="card-text text-muted">Terapeuta Ocupacional</p>
-            <p class="teacher-contact" onclick="copiarEmail('natali.cardenas@daemosorno.cl')">
-              <i class="bi bi-envelope-fill"></i>natali.cardenas@daemosorno.cl
+      <!-- Área Multidisciplinaria (sin fotografías, avatares de iniciales) -->
+      <section id="multidisciplinario" class="pie-section" aria-labelledby="titulo-multidisciplinario">
+        <div class="pie-section__header">
+          <div class="pie-section__title-group">
+            <span class="pie-section__eyebrow">Especialistas de Apoyo</span>
+            <h2 id="titulo-multidisciplinario" class="pie-section__title">Área Multidisciplinaria</h2>
+            <p class="pie-section__intro">
+              Profesionales de terapia ocupacional, psicología y fonoaudiología que brindan acompañamiento transversal a los cursos de la escuela.
             </p>
-            <a href="mailto:natali.cardenas@daemosorno.cl" class="btn">Contactar</a>
           </div>
+          <span class="pie-section__pill">
+            <i class="bi bi-people-fill" aria-hidden="true"></i>
+            3 especialistas
+          </span>
         </div>
-      </div>
-      <div class="col-lg-3 col-md-4 col-sm-6 mb-4">
-        <div class="card team-card h-100 text-center">
-          <div class="img-overlay"></div>
-          <img src="assets/img/personal/constanza-moll.webp" class="card-img-top team-card-img"
-            alt="Constanza Moll Psicóloga PIE">
-          <div class="card-body">
-            <h5 class="card-title">Constanza Moll</h5>
-            <p class="card-text text-muted">Psicóloga</p>
-            <p class="teacher-contact" onclick="copiarEmail('constanza.moll@daemosorno.cl')">
-              <i class="bi bi-envelope-fill"></i>constanza.moll@daemosorno.cl
-            </p>
-            <a href="mailto:constanza.moll@daemosorno.cl" class="btn">Contactar</a>
-          </div>
-        </div>
-      </div>
-      <div class="col-lg-3 col-md-4 col-sm-6 mb-4">
-        <div class="card team-card h-100 text-center">
-          <div class="img-overlay"></div>
-          <img src="assets/img/personal/daniela-munoz.webp" class="card-img-top team-card-img"
-            alt="Daniela Muñoz Psicóloga PIE">
-          <div class="card-body">
-            <h5 class="card-title">Daniela Muñoz</h5>
-            <p class="card-text text-muted">Educadora Diferencial Prekinder, Kinder y 1º Básico</p>
-            <p class="teacher-contact" onclick="copiarEmail('daniela.munoz@daemosorno.cl')">
-              <i class="bi bi-envelope-fill"></i>daniela.munoz@daemosorno.cl
-            </p>
-            <a href="mailto:daniela.munoz@daemosorno.cl" class="btn">Contactar</a>
-          </div>
-        </div>
-      </div>
-      <div class="col-lg-3 col-md-4 col-sm-6 mb-4">
-        <div class="card team-card h-100 text-center">
-          <div class="img-overlay"></div>
-          <img src="assets/img/personal/Elena-Pizarro.webp" class="card-img-top team-card-img"
-            alt="Elena Pizarro Psicóloga PIE">
-          <div class="card-body">
-            <h5 class="card-title">Elena Pizarro</h5>
-            <p class="card-text text-muted">Fonoaudióloga</p>
-            <p class="teacher-contact" onclick="copiarEmail('elena.pizarro@daemosorno.cl')">
-              <i class="bi bi-envelope-fill"></i>elena.pizarro@daemosorno.cl
-            </p>
-            <a href="mailto:elena.pizarro@daemosorno.cl" class="btn">Contactar</a>
-          </div>
-        </div>
-      </div>
-      <div class="col-lg-3 col-md-4 col-sm-6 mb-4">
-        <div class="card team-card h-100 text-center">
-          <div class="img-overlay"></div>
-          <img src="assets/img/personal/noemi-quintana.webp" class="card-img-top team-card-img"
-            alt="Noemí Quintana Educadora Diferencial">
-          <div class="card-body">
-            <h5 class="card-title">Noemí Quintana</h5>
-            <p class="card-text text-muted">Educadora Diferencial 7º B, 8º A y 8º B</p>
-            <p class="teacher-contact" onclick="copiarEmail('noemi.quintana@daemosorno.cl')">
-              <i class="bi bi-envelope-fill"></i>noemi.quintana@daemosorno.cl
-            </p>
-            <a href="mailto:noemi.quintana@daemosorno.cl" class="btn">Contactar</a>
-          </div>
-        </div>
-      </div>
-      <div class="col-lg-3 col-md-4 col-sm-6 mb-4">
-        <div class="card team-card h-100 text-center">
-          <div class="img-overlay"></div>
-          <img src="assets/img/personal/VIroscka-Rios.webp" class="card-img-top team-card-img"
-            alt="Viroscka Rios Psicóloga PIE">
-          <div class="card-body">
-            <h5 class="card-title">Viroscka Rios</h5>
-            <p class="card-text text-muted">Educadora Diferencial 5º, 6º y 7º A</p>
-            <p class="teacher-contact" onclick="copiarEmail('viroscka.rios@daemosorno.cl')">
-              <i class="bi bi-envelope-fill"></i>viroscka.rios@daemosorno.cl
-            </p>
-            <a href="mailto:viroscka.rios@daemosorno.cl" class="btn">Contactar</a>
-          </div>
-        </div>
-      </div>
-      <div class="col-lg-3 col-md-4 col-sm-6 mb-4">
-        <div class="card team-card h-100 text-center">
-          <div class="img-overlay"></div>
-          <img src="assets/img/personal/Zaida-Sepulveda.webp" class="card-img-top team-card-img"
-            alt="Zaida Sepulveda Psicóloga PIE">
-          <div class="card-body">
-            <h5 class="card-title">Zaida Sepulveda</h5>
-            <p class="card-text text-muted">Educadora Diferencial 2º, 3º y 4º Básico</p>
-            <p class="teacher-contact" onclick="copiarEmail('zaida.sepulveda@daemosorno.cl')">
-              <i class="bi bi-envelope-fill"></i>zaida.sepulveda@daemosorno.cl
-            </p>
-            <a href="mailto:zaida.sepulveda@daemosorno.cl" class="btn">Contactar</a>
-          </div>
-        </div>
-      </div>
-      <!-- <div class="col-lg-3 col-md-4 col-sm-6 mb-4">
-        <div class="card team-card h-100 text-center">
-          <div class="img-overlay"></div>
-          <img src="assets/img/personal/Carolina-Urrutia.webp" class="card-img-top team-card-img" alt="Carolina Urrutia Psicóloga PIE">
-          <div class="card-body">
-            <h5 class="card-title">Carolina Urrutia</h5>
-            <p class="card-text text-muted">Educadora Diferencial 1º y 3º Básico</p>
-            <p class="teacher-contact" onclick="copiarEmail('carolina.urrutia@daemosorno.cl')">
-              <i class="bi bi-envelope-fill"></i>carolina.urrutia@daemosorno.cl
-            </p>
-            <a href="mailto:carolina.urrutia@daemosorno.cl" class="btn">Contactar</a>
-          </div>
-        </div>
-      </div> -->
 
-      <!-- Add more team members as needed -->
+        <!-- HTML estático legible sin JS; hidratado progresivamente desde assets/data/equipo-pie.json -->
+        <div id="pie-multidisciplinario" class="pie-grid pie-grid--three-col">
+          <!-- <article> identifica cada perfil profesional como una unidad autónoma para buscadores e IA -->
+          <article class="pie-card pie-card--to">
+            <header class="pie-card__header">
+              <span class="pie-avatar pie-avatar--to" aria-hidden="true">NC</span>
+              <div class="pie-card__heading">
+                <h3 class="pie-card__title">Natali Cárdenas</h3>
+                <span class="pie-card__role">Terapeuta Ocupacional</span>
+              </div>
+            </header>
+
+            <dl class="pie-credentials">
+              <div class="pie-credentials__item">
+                <dt class="pie-credentials__label">
+                  <i class="bi bi-award-fill" aria-hidden="true"></i>
+                  <span>Título / Formación</span>
+                </dt>
+                <dd class="pie-credentials__value pie-credentials__value--pending">[Por confirmar con RR. HH./PIE]</dd>
+              </div>
+              <div class="pie-credentials__item">
+                <dt class="pie-credentials__label">
+                  <i class="bi bi-file-earmark-text-fill" aria-hidden="true"></i>
+                  <span>Reseña académica</span>
+                </dt>
+                <dd class="pie-credentials__value pie-credentials__value--pending">[Por confirmar con RR. HH./PIE]</dd>
+              </div>
+            </dl>
+
+            <footer class="pie-card__footer">
+              <div class="pie-email-box">
+                <span class="pie-email-box__address" id="email-natali-cardenas">natali.cardenas@daemosorno.cl</span>
+                <span class="pie-copy">
+                  <button type="button" class="pie-copy-btn" command="--copy" commandfor="email-natali-cardenas"
+                    aria-label="Copiar correo de Natali Cárdenas">
+                    <i class="bi bi-copy pie-icon-copy" aria-hidden="true"></i>
+                    <i class="bi bi-check-lg pie-icon-check" aria-hidden="true"></i>
+                  </button>
+                  <span class="pie-copy-tip" role="status"></span>
+                </span>
+              </div>
+              <div class="pie-actions">
+                <a href="mailto:natali.cardenas@daemosorno.cl" class="pie-btn pie-btn--primary"
+                  aria-label="Contactar a Natali Cárdenas por correo">
+                  <i class="bi bi-envelope-fill" aria-hidden="true"></i>
+                  <span>Contactar</span>
+                </a>
+                <button type="button" class="pie-btn pie-btn--linkedin pie-btn--disabled" aria-disabled="true"
+                  aria-label="LinkedIn de Natali Cárdenas no disponible">
+                  <i class="bi bi-linkedin" aria-hidden="true"></i>
+                  <span>LinkedIn</span>
+                </button>
+              </div>
+            </footer>
+          </article>
+
+          <article class="pie-card pie-card--psicologia">
+            <header class="pie-card__header">
+              <span class="pie-avatar pie-avatar--psicologia" aria-hidden="true">CM</span>
+              <div class="pie-card__heading">
+                <h3 class="pie-card__title">Constanza Moll</h3>
+                <span class="pie-card__role">Psicóloga</span>
+              </div>
+            </header>
+
+            <dl class="pie-credentials">
+              <div class="pie-credentials__item">
+                <dt class="pie-credentials__label">
+                  <i class="bi bi-award-fill" aria-hidden="true"></i>
+                  <span>Título / Formación</span>
+                </dt>
+                <dd class="pie-credentials__value pie-credentials__value--pending">[Por confirmar con RR. HH./PIE]</dd>
+              </div>
+              <div class="pie-credentials__item">
+                <dt class="pie-credentials__label">
+                  <i class="bi bi-file-earmark-text-fill" aria-hidden="true"></i>
+                  <span>Reseña académica</span>
+                </dt>
+                <dd class="pie-credentials__value pie-credentials__value--pending">[Por confirmar con RR. HH./PIE]</dd>
+              </div>
+            </dl>
+
+            <footer class="pie-card__footer">
+              <div class="pie-email-box">
+                <span class="pie-email-box__address" id="email-constanza-moll">constanza.moll@daemosorno.cl</span>
+                <span class="pie-copy">
+                  <button type="button" class="pie-copy-btn" command="--copy" commandfor="email-constanza-moll"
+                    aria-label="Copiar correo de Constanza Moll">
+                    <i class="bi bi-copy pie-icon-copy" aria-hidden="true"></i>
+                    <i class="bi bi-check-lg pie-icon-check" aria-hidden="true"></i>
+                  </button>
+                  <span class="pie-copy-tip" role="status"></span>
+                </span>
+              </div>
+              <div class="pie-actions">
+                <a href="mailto:constanza.moll@daemosorno.cl" class="pie-btn pie-btn--primary"
+                  aria-label="Contactar a Constanza Moll por correo">
+                  <i class="bi bi-envelope-fill" aria-hidden="true"></i>
+                  <span>Contactar</span>
+                </a>
+                <button type="button" class="pie-btn pie-btn--linkedin pie-btn--disabled" aria-disabled="true"
+                  aria-label="LinkedIn de Constanza Moll no disponible">
+                  <i class="bi bi-linkedin" aria-hidden="true"></i>
+                  <span>LinkedIn</span>
+                </button>
+              </div>
+            </footer>
+          </article>
+
+          <article class="pie-card pie-card--fono">
+            <header class="pie-card__header">
+              <span class="pie-avatar pie-avatar--fono" aria-hidden="true">EP</span>
+              <div class="pie-card__heading">
+                <h3 class="pie-card__title">Elena Pizarro</h3>
+                <span class="pie-card__role">Fonoaudióloga</span>
+              </div>
+            </header>
+
+            <dl class="pie-credentials">
+              <div class="pie-credentials__item">
+                <dt class="pie-credentials__label">
+                  <i class="bi bi-award-fill" aria-hidden="true"></i>
+                  <span>Título / Formación</span>
+                </dt>
+                <dd class="pie-credentials__value pie-credentials__value--pending">[Por confirmar con RR. HH./PIE]</dd>
+              </div>
+              <div class="pie-credentials__item">
+                <dt class="pie-credentials__label">
+                  <i class="bi bi-file-earmark-text-fill" aria-hidden="true"></i>
+                  <span>Reseña académica</span>
+                </dt>
+                <dd class="pie-credentials__value pie-credentials__value--pending">[Por confirmar con RR. HH./PIE]</dd>
+              </div>
+            </dl>
+
+            <footer class="pie-card__footer">
+              <div class="pie-email-box">
+                <span class="pie-email-box__address" id="email-elena-pizarro">elena.pizarro@daemosorno.cl</span>
+                <span class="pie-copy">
+                  <button type="button" class="pie-copy-btn" command="--copy" commandfor="email-elena-pizarro"
+                    aria-label="Copiar correo de Elena Pizarro">
+                    <i class="bi bi-copy pie-icon-copy" aria-hidden="true"></i>
+                    <i class="bi bi-check-lg pie-icon-check" aria-hidden="true"></i>
+                  </button>
+                  <span class="pie-copy-tip" role="status"></span>
+                </span>
+              </div>
+              <div class="pie-actions">
+                <a href="mailto:elena.pizarro@daemosorno.cl" class="pie-btn pie-btn--primary"
+                  aria-label="Contactar a Elena Pizarro por correo">
+                  <i class="bi bi-envelope-fill" aria-hidden="true"></i>
+                  <span>Contactar</span>
+                </a>
+                <button type="button" class="pie-btn pie-btn--linkedin pie-btn--disabled" aria-disabled="true"
+                  aria-label="LinkedIn de Elena Pizarro no disponible">
+                  <i class="bi bi-linkedin" aria-hidden="true"></i>
+                  <span>LinkedIn</span>
+                </button>
+              </div>
+            </footer>
+          </article>
+        </div>
+      </section>
+
+      <!-- Educadoras Diferenciales (sin fotografías, avatares de iniciales) -->
+      <section id="educadoras-diferenciales" class="pie-section" aria-labelledby="titulo-educadoras">
+        <div class="pie-section__header">
+          <div class="pie-section__title-group">
+            <span class="pie-section__eyebrow">Acompañamiento por Curso</span>
+            <h2 id="titulo-educadoras" class="pie-section__title">Educadoras Diferenciales</h2>
+            <p class="pie-section__intro">
+              Cada educadora diferencial apoya directamente a tres cursos desde Prekinder hasta 8º Básico, en coordinación con las profesoras jefes.
+            </p>
+          </div>
+          <span class="pie-section__pill">
+            <i class="bi bi-puzzle-fill" aria-hidden="true"></i>
+            4 educadoras
+          </span>
+        </div>
+
+        <div id="pie-educadoras" class="pie-grid pie-grid--two-col">
+          <article class="pie-card pie-card--ed-dif">
+            <header class="pie-card__header">
+              <span class="pie-avatar pie-avatar--ed-dif" aria-hidden="true">DM</span>
+              <div class="pie-card__heading">
+                <h3 class="pie-card__title">Daniela Muñoz</h3>
+                <span class="pie-card__role">Educadora Diferencial</span>
+                <span class="pie-card__courses">
+                  <i class="bi bi-mortarboard-fill" aria-hidden="true"></i>
+                  <span>Prekinder, Kinder y 1º Básico</span>
+                </span>
+              </div>
+            </header>
+
+            <dl class="pie-credentials">
+              <div class="pie-credentials__item">
+                <dt class="pie-credentials__label">
+                  <i class="bi bi-award-fill" aria-hidden="true"></i>
+                  <span>Título / Formación</span>
+                </dt>
+                <dd class="pie-credentials__value pie-credentials__value--pending">[Por confirmar con RR. HH./PIE]</dd>
+              </div>
+              <div class="pie-credentials__item">
+                <dt class="pie-credentials__label">
+                  <i class="bi bi-file-earmark-text-fill" aria-hidden="true"></i>
+                  <span>Reseña académica</span>
+                </dt>
+                <dd class="pie-credentials__value pie-credentials__value--pending">[Por confirmar con RR. HH./PIE]</dd>
+              </div>
+            </dl>
+
+            <footer class="pie-card__footer">
+              <div class="pie-email-box">
+                <span class="pie-email-box__address" id="email-daniela-munoz">daniela.munoz@daemosorno.cl</span>
+                <span class="pie-copy">
+                  <button type="button" class="pie-copy-btn" command="--copy" commandfor="email-daniela-munoz"
+                    aria-label="Copiar correo de Daniela Muñoz">
+                    <i class="bi bi-copy pie-icon-copy" aria-hidden="true"></i>
+                    <i class="bi bi-check-lg pie-icon-check" aria-hidden="true"></i>
+                  </button>
+                  <span class="pie-copy-tip" role="status"></span>
+                </span>
+              </div>
+              <div class="pie-actions">
+                <a href="mailto:daniela.munoz@daemosorno.cl" class="pie-btn pie-btn--primary"
+                  aria-label="Contactar a Daniela Muñoz por correo">
+                  <i class="bi bi-envelope-fill" aria-hidden="true"></i>
+                  <span>Contactar</span>
+                </a>
+                <button type="button" class="pie-btn pie-btn--linkedin pie-btn--disabled" aria-disabled="true"
+                  aria-label="LinkedIn de Daniela Muñoz no disponible">
+                  <i class="bi bi-linkedin" aria-hidden="true"></i>
+                  <span>LinkedIn</span>
+                </button>
+              </div>
+            </footer>
+          </article>
+
+          <article class="pie-card pie-card--ed-dif">
+            <header class="pie-card__header">
+              <span class="pie-avatar pie-avatar--ed-dif" aria-hidden="true">ZS</span>
+              <div class="pie-card__heading">
+                <h3 class="pie-card__title">Zaida Sepúlveda</h3>
+                <span class="pie-card__role">Educadora Diferencial</span>
+                <span class="pie-card__courses">
+                  <i class="bi bi-mortarboard-fill" aria-hidden="true"></i>
+                  <span>2º, 3º y 4º Básico</span>
+                </span>
+              </div>
+            </header>
+
+            <dl class="pie-credentials">
+              <div class="pie-credentials__item">
+                <dt class="pie-credentials__label">
+                  <i class="bi bi-award-fill" aria-hidden="true"></i>
+                  <span>Título / Formación</span>
+                </dt>
+                <dd class="pie-credentials__value pie-credentials__value--pending">[Por confirmar con RR. HH./PIE]</dd>
+              </div>
+              <div class="pie-credentials__item">
+                <dt class="pie-credentials__label">
+                  <i class="bi bi-file-earmark-text-fill" aria-hidden="true"></i>
+                  <span>Reseña académica</span>
+                </dt>
+                <dd class="pie-credentials__value pie-credentials__value--pending">[Por confirmar con RR. HH./PIE]</dd>
+              </div>
+            </dl>
+
+            <footer class="pie-card__footer">
+              <div class="pie-email-box">
+                <span class="pie-email-box__address" id="email-zaida-sepulveda">zaida.sepulveda@daemosorno.cl</span>
+                <span class="pie-copy">
+                  <button type="button" class="pie-copy-btn" command="--copy" commandfor="email-zaida-sepulveda"
+                    aria-label="Copiar correo de Zaida Sepúlveda">
+                    <i class="bi bi-copy pie-icon-copy" aria-hidden="true"></i>
+                    <i class="bi bi-check-lg pie-icon-check" aria-hidden="true"></i>
+                  </button>
+                  <span class="pie-copy-tip" role="status"></span>
+                </span>
+              </div>
+              <div class="pie-actions">
+                <a href="mailto:zaida.sepulveda@daemosorno.cl" class="pie-btn pie-btn--primary"
+                  aria-label="Contactar a Zaida Sepúlveda por correo">
+                  <i class="bi bi-envelope-fill" aria-hidden="true"></i>
+                  <span>Contactar</span>
+                </a>
+                <button type="button" class="pie-btn pie-btn--linkedin pie-btn--disabled" aria-disabled="true"
+                  aria-label="LinkedIn de Zaida Sepúlveda no disponible">
+                  <i class="bi bi-linkedin" aria-hidden="true"></i>
+                  <span>LinkedIn</span>
+                </button>
+              </div>
+            </footer>
+          </article>
+
+          <article class="pie-card pie-card--ed-dif">
+            <header class="pie-card__header">
+              <span class="pie-avatar pie-avatar--ed-dif" aria-hidden="true">VR</span>
+              <div class="pie-card__heading">
+                <h3 class="pie-card__title">Viroscka Rios</h3>
+                <span class="pie-card__role">Educadora Diferencial</span>
+                <span class="pie-card__courses">
+                  <i class="bi bi-mortarboard-fill" aria-hidden="true"></i>
+                  <span>6º, 7º A y 7º B</span>
+                </span>
+              </div>
+            </header>
+
+            <dl class="pie-credentials">
+              <div class="pie-credentials__item">
+                <dt class="pie-credentials__label">
+                  <i class="bi bi-award-fill" aria-hidden="true"></i>
+                  <span>Título / Formación</span>
+                </dt>
+                <dd class="pie-credentials__value pie-credentials__value--pending">[Por confirmar con RR. HH./PIE]</dd>
+              </div>
+              <div class="pie-credentials__item">
+                <dt class="pie-credentials__label">
+                  <i class="bi bi-file-earmark-text-fill" aria-hidden="true"></i>
+                  <span>Reseña académica</span>
+                </dt>
+                <dd class="pie-credentials__value pie-credentials__value--pending">[Por confirmar con RR. HH./PIE]</dd>
+              </div>
+            </dl>
+
+            <footer class="pie-card__footer">
+              <div class="pie-email-box">
+                <span class="pie-email-box__address" id="email-viroscka-rios">viroscka.rios@daemosorno.cl</span>
+                <span class="pie-copy">
+                  <button type="button" class="pie-copy-btn" command="--copy" commandfor="email-viroscka-rios"
+                    aria-label="Copiar correo de Viroscka Rios">
+                    <i class="bi bi-copy pie-icon-copy" aria-hidden="true"></i>
+                    <i class="bi bi-check-lg pie-icon-check" aria-hidden="true"></i>
+                  </button>
+                  <span class="pie-copy-tip" role="status"></span>
+                </span>
+              </div>
+              <div class="pie-actions">
+                <a href="mailto:viroscka.rios@daemosorno.cl" class="pie-btn pie-btn--primary"
+                  aria-label="Contactar a Viroscka Rios por correo">
+                  <i class="bi bi-envelope-fill" aria-hidden="true"></i>
+                  <span>Contactar</span>
+                </a>
+                <button type="button" class="pie-btn pie-btn--linkedin pie-btn--disabled" aria-disabled="true"
+                  aria-label="LinkedIn de Viroscka Rios no disponible">
+                  <i class="bi bi-linkedin" aria-hidden="true"></i>
+                  <span>LinkedIn</span>
+                </button>
+              </div>
+            </footer>
+          </article>
+
+          <article class="pie-card pie-card--ed-dif">
+            <header class="pie-card__header">
+              <span class="pie-avatar pie-avatar--ed-dif" aria-hidden="true">NQ</span>
+              <div class="pie-card__heading">
+                <h3 class="pie-card__title">Noemí Quintana</h3>
+                <span class="pie-card__role">Educadora Diferencial</span>
+                <span class="pie-card__courses">
+                  <i class="bi bi-mortarboard-fill" aria-hidden="true"></i>
+                  <span>5º, 8º A y 8º B</span>
+                </span>
+              </div>
+            </header>
+
+            <dl class="pie-credentials">
+              <div class="pie-credentials__item">
+                <dt class="pie-credentials__label">
+                  <i class="bi bi-award-fill" aria-hidden="true"></i>
+                  <span>Título / Formación</span>
+                </dt>
+                <dd class="pie-credentials__value pie-credentials__value--pending">[Por confirmar con RR. HH./PIE]</dd>
+              </div>
+              <div class="pie-credentials__item">
+                <dt class="pie-credentials__label">
+                  <i class="bi bi-file-earmark-text-fill" aria-hidden="true"></i>
+                  <span>Reseña académica</span>
+                </dt>
+                <dd class="pie-credentials__value pie-credentials__value--pending">[Por confirmar con RR. HH./PIE]</dd>
+              </div>
+            </dl>
+
+            <footer class="pie-card__footer">
+              <div class="pie-email-box">
+                <span class="pie-email-box__address" id="email-noemi-quintana">noemi.quintana@daemosorno.cl</span>
+                <span class="pie-copy">
+                  <button type="button" class="pie-copy-btn" command="--copy" commandfor="email-noemi-quintana"
+                    aria-label="Copiar correo de Noemí Quintana">
+                    <i class="bi bi-copy pie-icon-copy" aria-hidden="true"></i>
+                    <i class="bi bi-check-lg pie-icon-check" aria-hidden="true"></i>
+                  </button>
+                  <span class="pie-copy-tip" role="status"></span>
+                </span>
+              </div>
+              <div class="pie-actions">
+                <a href="mailto:noemi.quintana@daemosorno.cl" class="pie-btn pie-btn--primary"
+                  aria-label="Contactar a Noemí Quintana por correo">
+                  <i class="bi bi-envelope-fill" aria-hidden="true"></i>
+                  <span>Contactar</span>
+                </a>
+                <button type="button" class="pie-btn pie-btn--linkedin pie-btn--disabled" aria-disabled="true"
+                  aria-label="LinkedIn de Noemí Quintana no disponible">
+                  <i class="bi bi-linkedin" aria-hidden="true"></i>
+                  <span>LinkedIn</span>
+                </button>
+              </div>
+            </footer>
+          </article>
+        </div>
+      </section>
+
+      <!-- Nota de privacidad y verificación pendiente (Ley N.º 21.719) -->
+      <aside class="pie-privacy-note" aria-labelledby="nota-privacidad-pie">
+        <i class="bi bi-shield-lock-fill pie-privacy-note__icon" aria-hidden="true"></i>
+        <div>
+          <h2 id="nota-privacidad-pie" class="pie-privacy-note__title">Privacidad y Resguardo de Datos Personales</h2>
+          <p class="pie-privacy-note__text">
+            Por resguardo de privacidad, esta página mantiene fotografía únicamente para la Coordinación PIE mientras se revisan los consentimientos informados y el cumplimiento aplicable de la Ley N.º 21.719 sobre Protección de Datos Personales. Puedes revisar la asignación por curso en <a href="profes-jefes.html" class="pie-privacy-note__link">Profesores Jefes y Equipos de Aula</a>.
+          </p>
+        </div>
+      </aside>
     </div>
   </main>
 
@@ -249,6 +730,8 @@
   <!-- Custom JS con defer (Regla 3 GEMINI.md) -->
   <script src="assets/js/main.js" defer></script>
   <script src="assets/js/custom.js" defer></script>
+  <script src="assets/js/profes-jefes.js" defer></script>
+  <script src="assets/js/programa-pie.js" defer></script>
 </body>
 
 </html>
